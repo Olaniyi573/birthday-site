@@ -1,0 +1,116 @@
+/*
+Challenge:
+Style the app according to the provided design.
+The font is called "Happy Monkey" and can be
+embedded via Google Fonts.
+
+Don't know how to make an image round? Google it!
+Also, consider how you should select the image 
+(class vs id vs element selector).
+*/
+.happy-monkey-regular {
+  font-family: "Happy Monkey", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bff-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 4px solid #efb0c9;
+}
+
+#hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+#bday-date {
+    background-color: #efb0c9;
+    padding: 4px 8px;
+    border-radius: 8px;
+    margin: 0;
+}
+
+#bday-age {
+    background-color: #efb0c9;
+    padding: 4px 8px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    margin-top: 20px;
+    margin: 20px 0 10px 0;
+}
+
+body {
+    text-align: center;
+    background: linear-gradient(#a2d2ff, #efb0c9);
+    color: #ffffff;
+    text-shadow: 0px 0px 1px black;
+}
+
+#happy:hover {
+    background-image: url("images/happy.gif");
+    transition: background-image 0.5s ease-in-out;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-hint {
+    margin-top: 0;
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-img {
+    width: 400px;
+    border: 4px solid white;
+    border-radius: 8px;
+    background-image: url("images/gift-cover.jpg");
+    background-size:cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 400px;
+    width: 400px;
+    margin: 0 auto;
+}
+
+#looking-good:hover {
+    background-image: url("images/hot.gif");
+    transition: background-image 0.5s ease-in-out;
+}
+
+#genius:hover {
+    background-image: url("images/genius.gif");
+    transition: background-image 0.5s ease-in-out;
+}
+
+#badass:hover {
+    background-image: url("images/badass.gif");
+    transition: background-image 0.5s ease-in-out;
+}
+
+#cheers {
+    height: 200px;
+}
+
+#cheers:hover {
+    background-image: url("images/cheers.gif");
+    transition: background-image 0.5s ease-in-out;
+}
+
+#footer {
+    width: 400px;
+    margin: 40px auto 10px;
+    font-style: italic;
+}
+
+a {
+    color: white;
+}
